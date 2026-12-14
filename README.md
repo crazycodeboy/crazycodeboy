@@ -7,7 +7,7 @@ Mobile Architect transitioning deep into **AI Engineering & Agent Harnesses** �
 ### 🚀 Featured · AI Engineering & Agent Skills
 
 - **[awesome-mobile-agent-skills](https://github.com/crazycodeboy/awesome-mobile-agent-skills)** — Production Agent Skills, auto stack router & 8 zero-dependency deterministic CLI auditors for **Flutter, React Native, Android, iOS & HarmonyOS** (`npx skills add crazycodeboy/awesome-mobile-agent-skills`).
-  - [Browse Interactive Catalog](https://crazycodeboy.github.io/awesome-mobile-agent-skills/) · [简体中文文档](https://github.com/crazycodeboy/awesome-mobile-agent-skills/blob/main/README.zh-CN.md)
+  - [Browse Interactive Catalog](https://skills.geekailab.com) · [简体中文文档](https://github.com/crazycodeboy/awesome-mobile-agent-skills/blob/main/README.zh-CN.md)
 
 ### 📱 Classic Mobile Open Source (25,000+ GitHub Stars)
 
